@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио веб-разработчика</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Портфолио</a>
+            <ul class="nav-menu">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="about">
+            <div class="container hero-content">
+                <h1>Привет, я <span class="highlight">Веб-Разработчик</span></h1>
+                <p class="subtitle">Создаю современные и функциональные веб-сайты</p>
+                <p class="description">
+                    Специализируюсь на разработке frontend и backend решений. 
+                    Помогаю бизнесу присутствовать онлайн с помощью качественных веб-технологий.
+                </p>
+                <a href="#contact" class="btn">Связаться со мной</a>
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+            <div class="container">
+                <h2>Мои навыки</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Frontend</h3>
+                        <ul>
+                            <li>HTML5 / CSS3</li>
+                            <li>JavaScript / TypeScript</li>
+                            <li>React / Vue.js</li>
+                            <li>Responsive Design</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Backend</h3>
+                        <ul>
+                            <li>Node.js / Python</li>
+                            <li>Express / FastAPI</li>
+                            <li>PostgreSQL / MongoDB</li>
+                            <li>REST API</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Инструменты</h3>
+                        <ul>
+                            <li>Git / GitHub</li>
+                            <li>Docker</li>
+                            <li>Webpack / Vite</li>
+                            <li>Figma</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="container">
+                <h2>Мои проекты</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-image"></div>
+                        <div class="project-info">
+                            <h3>Классическое портфолио</h3>
+                            <p>Многостраничное портфолио с разделами: Обо мне, Навыки, Проекты, Контакты</p>
+                            <div class="tech-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>Responsive</span>
+                            </div>
+                            <a href="portfolio-classic/index.html" class="project-link">Посмотреть →</a>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image"></div>
+                        <div class="project-info">
+                            <h3>Портфолио с акцентом на проекты</h3>
+                            <p>Современное портфолио с крупной презентацией работ и статистикой</p>
+                            <div class="tech-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>Grid</span>
+                            </div>
+                            <a href="portfolio-projects/index.html" class="project-link">Посмотреть →</a>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image"></div>
+                        <div class="project-info">
+                            <h3>Минималистичное портфолио</h3>
+                            <p>Одностраничное портфолио с боковой навигацией и чистым дизайном</p>
+                            <div class="tech-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>Flexbox</span>
+                            </div>
+                            <a href="portfolio-minimal/index.html" class="project-link">Посмотреть →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2>Свяжитесь со мной</h2>
+                <p>Готов обсудить ваш проект и предложить лучшие решения</p>
+                <div class="contact-links">
+                    <a href="mailto:frilansyuldas@gmail.com" class="contact-link">📧 frilansyuldas@gmail.com</a>
+                    <a href="https://t.me/Stark1134" class="contact-link" target="_blank">✈️ Telegram @Stark1134</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Веб-Разработчик. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
